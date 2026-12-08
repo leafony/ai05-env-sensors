@@ -3178,6 +3178,17 @@
 			(uuid "8d24f0bf-f891-4cd8-baf9-49c0097e8eb1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Leafony:CN_F29_B29"
 		(layer "F.Cu")
@@ -4477,6 +4488,17 @@
 			(uuid "ebfb31eb-6e77-4e86-8b1a-43214a82c63a")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -22307,6 +22329,17 @@
 			(uuid "1e8b1ccf-7558-444e-b1b6-52bb3a1d46f2")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "AI05:Bosch_LGA-8_3x3mm_P0.8mm_ClockwisePinNumbering_Recommended"
 		(layer "F.Cu")
@@ -30341,6 +30374,17 @@
 			(uuid "b43cb7ec-158d-494b-8c9a-96b9194b1173")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -36120,6 +36164,17 @@
 			(uuid "e409bade-b938-468d-9528-f7606fcee9f7")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -56418,6 +56473,17 @@
 			(uuid "7a5258ed-5fe0-4258-b9a8-2369c706ad95")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Resistor_SMD:R_0402_1005Metric"
 		(layer "F.Cu")
@@ -66818,6 +66884,17 @@
 			(uuid "5686e1a0-51e0-49f4-8048-ac9697b99c71")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -69502,6 +69579,17 @@
 			(uuid "b6cc89f8-5429-4586-aa8c-9fb5dccfabce")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -72021,6 +72109,17 @@
 			(uuid "f894dd58-2c7a-4c12-802d-2bd4d6a7c533")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -74056,6 +74155,17 @@
 			(uuid "04d1d275-f417-4556-8151-6d6463ddba6b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
@@ -78666,6 +78776,17 @@
 			(uuid "de9128a4-c204-435b-bb3c-9a8fae69a7b3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
@@ -83226,6 +83347,17 @@
 			(uuid "a701d0de-3d44-4c64-88c2-b23aa103f68f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/../lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")

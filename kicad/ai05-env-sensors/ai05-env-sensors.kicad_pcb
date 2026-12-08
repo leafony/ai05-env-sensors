@@ -4855,6 +4855,17 @@
 			(uuid "4e63cf0b-8aa3-44e3-999e-0e61ff27236e")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/lib/3dmodels/AZ61_Connector.step"
+			(offset
+				(xyz -5.425 3.975 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz -90 0 0)
+			)
+		)
 	)
 	(footprint "Capacitor_SMD:C_0402_1005Metric"
 		(layer "F.Cu")
