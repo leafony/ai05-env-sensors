@@ -45,7 +45,7 @@ jobs:
             kicad-cli pcb render --side "$side" --width 960 --height 960 --use-board-stackup-colors --zoom 0.9 \
               --output "output/$side.png" "$board"
           done
-          kicad-cli pcb export glb --no-dnp --subst-models \
+          kicad-cli pcb export glb --force --no-dnp --subst-models \
             --include-pads --include-silkscreen --include-soldermask \
             --output output/board.glb "$board"
           test -s output/board.glb
