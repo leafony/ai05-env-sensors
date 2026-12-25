@@ -41,6 +41,8 @@ SDA/SCL のプルアップはAP03 STM32リーフに搭載されているためDN
 
 [`accel_shock_fifo`](platformio/accel_shock_fifo/README.md) は衝撃検出後の加速度100点をFIFOから取得します。付属のブラウザービューアで3軸の波形表示とCSV保存ができます。
 
+[`accel_tilt_level`](platformio/accel_tilt_level/README.md) は重力の向きから基板の傾きを求め、付属のブラウザービューアで水準器のように表示します。置いた姿勢を0°にする機能と、しきい値を超えた傾きの判定があります。
+
 ## ライセンス
 
 MIT
